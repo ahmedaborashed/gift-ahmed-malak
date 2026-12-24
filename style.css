@@ -306,3 +306,8 @@ html{scroll-behavior:smooth}body{background:var(--bg);color:#fff8fb;font-family:
 }
 .gate p.gate-hint{display:inline-flex;align-items:center;gap:9px;margin:14px 0 2px;padding:8px 16px;border:1px solid rgba(232,183,203,.32);border-radius:999px;background:rgba(255,255,255,.07);color:#efe3ea;font-size:12.5px;line-height:1.4;letter-spacing:.2px;box-shadow:0 6px 22px #0003}
 .gate p.gate-hint b{color:#fff;font-weight:800;font-size:14px;direction:ltr;unicode-bidi:embed;letter-spacing:2px}
+
+/* Photo 03 also keeps its natural aspect so nobody is cropped out of frame */
+.memory-photo:has(img[src="images/03.jpeg"]){height:auto;max-width:500px;width:100%}
+.memory-photo:has(img[src="images/03.jpeg"]) img{width:100%;height:auto;object-fit:contain;transform:none}
+@media (max-width:600px){.memory-photo:has(img[src="images/03.jpeg"]){height:auto;max-width:100%}}
