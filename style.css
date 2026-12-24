@@ -304,3 +304,5 @@ html{scroll-behavior:smooth}body{background:var(--bg);color:#fff8fb;font-family:
         line-height: 2.2;
     }
 }
+.gate-hint{font-size:11.5px!important;color:#9b899e!important;margin:12px 0 0!important;letter-spacing:.3px;line-height:1.6!important}
+.gate-hint b{color:#d9c2a1;font-weight:600;direction:ltr;unicode-bidi:embed;letter-spacing:1px}
